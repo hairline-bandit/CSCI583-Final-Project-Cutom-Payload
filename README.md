@@ -1,2 +1,2 @@
 # CSCI583-Final-Project-Cutom-Payload
-The custom payload used by Singularity of Origin to discover IoT devices on a network.
+Put tapo-discover.js in the payloads directory within your Singularity of Origin install. Update the manager-config.json file accordingly
